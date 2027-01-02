@@ -92,6 +92,7 @@ window.ULANA_WORDS = {
     believe: ["wide.jpg", "Torches and fire dancers across a lawn at night, guests seated", 1350, 900, "50% 45%"],
     people: ["d-hula.jpg", "A hula dancer in a haku lei, laughing as she dances at night", 900, 1350, "50% 34%"],
     show: ["dscf4948.jpg", "Three Tahitian dancers smiling in a line", 900, 1350, "50% 62%"],
+    credits: { "kahiko.jpg": "© HawaiiMediaCollective" }, // the photographer's terms: this line on every use of the conch photo (N-576)
     moves: [["kahiko.jpg", 1280, 1600, "50% 40%", "A performer in ti leaf lei blowing a conch shell beside a torch"],
             ["hula-tall.jpg", 1240, 1550, "50% 30%", "A hula dancer smiling, one arm raised"],
             ["pair.jpg", 900, 1350, "50% 30%", "Two Tahitian dancers in grass skirts and tall headdresses"],
